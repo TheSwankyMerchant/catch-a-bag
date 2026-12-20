@@ -20,9 +20,11 @@ let difficulty = "hard";
  * will return a random integer between 10 and 200.
  *
  */
+
 function randomInteger(min, max) {
-  // return Math.floor(Math.random() * (max - min + 1)) + min;
+  return Math.floor(Math.random() * (max - min + 1)) + min;
 }
+// return Math.floor(Math.random() * (max - min + 1)) + min;
 
 /**
  * Sets the time delay given a difficulty parameter.
@@ -39,10 +41,16 @@ function randomInteger(min, max) {
  * setDelay("hard") //> returns 856 (returns a random number between 600 and 1200).
  *
  */
+// TODO: Write your code here.
 function setDelay(difficulty) {
-  // TODO: Write your code here.
+  if (difficulty === "easy") {
+    return 1500;
+  } else if (difficulty === "normal") {
+    return 1000;
+  } else if (difficulty === "hard") {
+    return randomInteger(600, 1200);
+  }
 }
-
 /**
  * Chooses a random hole from a list of holes.
  *
@@ -59,6 +67,10 @@ function setDelay(difficulty) {
  */
 function chooseHole(holes) {
   // TODO: Write your code here.
+  function chooseHole(holes) {
+    const randomIndex = randomInteger(0, holes.length - 1);
+    return holes[randomIndex];
+  }
 }
 
 /**
