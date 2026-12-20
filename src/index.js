@@ -66,11 +66,15 @@ function setDelay(difficulty) {
  * chooseHole(holes) //> returns one of the 9 holes that you defined
  */
 function chooseHole(holes) {
-  // TODO: Write your code here.
-  function chooseHole(holes) {
-    const randomIndex = randomInteger(0, holes.length - 1);
-    return holes[randomIndex];
+  const randomIndex = randomInteger(0, holes.length - 1);
+  const hole = holes[randomIndex];
+
+  if (hole === lastHole) {
+    return chooseHole(holes);
   }
+
+  lastHole = hole;
+  return hole;
 }
 
 /**
@@ -189,12 +193,14 @@ function clearScore() {
  *
  */
 function updateTimer() {
-  // TODO: Write your code here.
-  // hint: this code is provided to you in the instructions.
+  if (time > 0) {
+    time -= 1;
+  }
+
+  timerDisplay.textContent = time;
 
   return time;
 }
-
 /**
  *
  * Starts the timer using setInterval. For each 1000ms (1 second)
@@ -203,7 +209,7 @@ function updateTimer() {
  */
 function startTimer() {
   // TODO: Write your code here
-  // timer = setInterval(updateTimer, 1000);
+  timer = setInterval(updateTimer, 1000);
   return timer;
 }
 
