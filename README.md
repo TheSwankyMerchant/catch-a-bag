@@ -1,4 +1,12 @@
-# Whack-a-Mole!
+# Catch-A-Bag — Luxury Boutique Edition
+
+Sections 01–13 of your project documentation
+
+---
+
+# Original Capstone Requirements
+
+Chegg's existing README content, unchanged.# Whack-a-Mole!
 
 A local game development studio has decided to create a new game that's based on Whack-A-Mole. If you've ever been to an arcade, you have probably seen or played Whack-A-Mole. It's a game in which a player uses a mallet to hit toy moles, which appear at random, back into their holes.
 
