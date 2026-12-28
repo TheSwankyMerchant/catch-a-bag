@@ -172,7 +172,7 @@ module.exports = reloadCSS;
 var reloadCSS = require('_css_loader');
 module.hot.dispose(reloadCSS);
 module.hot.accept(reloadCSS);
-},{"./../assets/bag-01.png":[["bag-01.6a4b9602.png","assets/bag-01.png"],"assets/bag-01.png"],"./../assets/bag-02.png":[["bag-02.f2e24ec6.png","assets/bag-02.png"],"assets/bag-02.png"],"./../assets/bag-03.png":[["bag-03.55fa44be.png","assets/bag-03.png"],"assets/bag-03.png"],"./../assets/bag-04.png":[["bag-04.f7724a8a.png","assets/bag-04.png"],"assets/bag-04.png"],"./../assets/bag-05.png":[["bag-05.cbef601e.png","assets/bag-05.png"],"assets/bag-05.png"],"./../assets/bag-06.png":[["bag-06.d9e0e71b.png","assets/bag-06.png"],"assets/bag-06.png"],"./../assets/bag-07.png":[["bag-07.964f8a9b.png","assets/bag-07.png"],"assets/bag-07.png"],"./../assets/bag-08.png":[["bag-08.b8cf5f92.png","assets/bag-08.png"],"assets/bag-08.png"],"./../assets/bag-09.png":[["bag-09.acf027a0.png","assets/bag-09.png"],"assets/bag-09.png"],"_css_loader":"node_modules/parcel-bundler/src/builtins/css-loader.js"}],"node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
+},{"./../assets/boutique-background.png":[["boutique-background.c4c292a0.png","assets/boutique-background.png"],"assets/boutique-background.png"],"./../assets/bag-01.png":[["bag-01.6a4b9602.png","assets/bag-01.png"],"assets/bag-01.png"],"./../assets/bag-02.png":[["bag-02.f2e24ec6.png","assets/bag-02.png"],"assets/bag-02.png"],"./../assets/bag-03.png":[["bag-03.55fa44be.png","assets/bag-03.png"],"assets/bag-03.png"],"./../assets/bag-04.png":[["bag-04.f7724a8a.png","assets/bag-04.png"],"assets/bag-04.png"],"./../assets/bag-05.png":[["bag-05.cbef601e.png","assets/bag-05.png"],"assets/bag-05.png"],"./../assets/bag-06.png":[["bag-06.d9e0e71b.png","assets/bag-06.png"],"assets/bag-06.png"],"./../assets/bag-07.png":[["bag-07.964f8a9b.png","assets/bag-07.png"],"assets/bag-07.png"],"./../assets/bag-08.png":[["bag-08.b8cf5f92.png","assets/bag-08.png"],"assets/bag-08.png"],"./../assets/bag-09.png":[["bag-09.acf027a0.png","assets/bag-09.png"],"assets/bag-09.png"],"_css_loader":"node_modules/parcel-bundler/src/builtins/css-loader.js"}],"node_modules/parcel-bundler/src/builtins/hmr-runtime.js":[function(require,module,exports) {
 var global = arguments[3];
 var OVERLAY_ID = '__parcel__error__overlay__';
 var OldModule = module.bundle.Module;
@@ -197,7 +197,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "56922" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "57656" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
