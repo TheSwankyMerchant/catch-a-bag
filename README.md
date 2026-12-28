@@ -1,8 +1,474 @@
-# Catch-A-Bag — Luxury Boutique Edition
 
-Sections 01–13 of your project documentation
+# 👜 Catch-A-Bag — Luxury Boutique Edition
+
+**Click START to Slay!**
+
+## 01 — Project Overview
+
+- Developer: Alexzandara Love
+- Program: Chegg Skills — Web Development Certificate
+- Project: Final Capstone
+- Original Game: Whack-A-Mole
+- Customized Game: Catch-A-Bag
+- Completion: December 2026
+
+### Project Links
+
+- [Play Catch-A-Bag](https://theswankymerchant.github.io/catch-a-bag/)
+- [GitHub Repository](https://github.com/TheSwankyMerchant/catch-a-bag)
+- [Git Commit History](https://github.com/TheSwankyMerchant/catch-a-bag/commits/main/)
+
+### Game Selection
+
+I selected Whack-A-Mole as my final capstone because
+it provided an opportunity to demonstrate JavaScript,
+DOM manipulation, event handling, randomization,
+timing functions, and creative web design.
+
+I transformed the traditional arcade game into
+Catch-A-Bag, an interactive luxury handbag boutique
+experience inspired by my personal interest in
+fashion, luxury handbags, and entrepreneurship.
+
+The objective is to catch as many handbags as possible
+before the 10-second countdown expires.
+
+## 02 — Technologies and Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- npm
+- Parcel
+- Jest
+- Puppeteer
+- Visual Studio Code
+- Git
+- GitHub
+- GitHub Pages
+- ChatGPT
+
+## 03 — Project Planning and Implementation
+
+I organized development around the seven provided
+user stories. My approach was to establish the core
+functionality, validate each component incrementally,
+customize the visual design, and deploy the application.
+
+| User Story | Implementation |
+|---|---|
+| US-01 | Establish HTML structure and DOM selectors |
+| US-02 | Implement randomization and difficulty logic |
+| US-03 | Implement handbag visibility and game lifecycle |
+| US-04 | Implement scoring and click event listeners |
+| US-05 | Implement countdown timer |
+| US-06 | Customize the game with original visual designs |
+| US-07 | Deploy the application using GitHub Pages |
+
+### Implementation Strategy
+
+1. Review the starter code and acceptance criteria.
+2. Establish a baseline using automated tests.
+3. Complete the HTML structure.
+4. Implement JavaScript functions incrementally.
+5. Run automated tests after major changes.
+6. Commit completed functionality using Git.
+7. Customize CSS and image assets.
+8. Conduct manual gameplay testing.
+9. Build and deploy the application.
+10. Complete project documentation.
+
+This approach allowed me to isolate defects,
+monitor progress, and reduce the risk of introducing
+multiple issues simultaneously.
+
+## 04 — Functions, Features, and Algorithms
+
+### Randomization
+
+- `randomInteger(min, max)` generates a random
+  integer within a specified range.
+
+- `setDelay(difficulty)` determines how long a
+  handbag remains visible based on difficulty.
+
+- `chooseHole(holes)` randomly selects a display
+  position and prevents consecutive selections
+  of the same position.
+
+### Handbag Visibility
+
+- `toggleVisibility(hole)` toggles the CSS show
+  class to reveal or hide a handbag.
+
+- `showAndHide(hole, delay)` uses setTimeout()
+  to control how long a handbag remains visible.
+
+- `showUp()` coordinates random position selection
+  and display duration.
+
+### Game Lifecycle
+
+- `startGame()` clears the score, initializes
+  the countdown, registers event listeners,
+  starts the timer, and begins gameplay.
+
+- `gameOver()` determines whether gameplay
+  should continue or stop.
+
+- `stopGame()` clears the countdown interval
+  when the game ends.
+
+### Scoring
+
+- `updateScore()` increments the player's score
+  and updates the scoreboard.
+
+- `clearScore()` resets the score to zero.
+
+- `whack(event)` handles handbag click events
+  and updates the score during active gameplay.
+
+- `setEventListeners()` registers click event
+  listeners for the handbag sprites.
+
+### Countdown Timer
+
+- `setDuration(duration)` initializes the game
+  duration and updates the timer display.
+
+- `startTimer()` uses setInterval() to execute
+  the countdown function every second.
+
+- `updateTimer()` decreases the remaining time
+  and updates the timer displayed to the player.
+
+## 05 — Originality and Creative Design
+
+I transformed the original Whack-A-Mole game into
+an immersive luxury handbag boutique experience.
+
+My objective was to create an environment that
+resembled shopping inside an upscale boutique
+rather than playing a traditional arcade game.
+
+Customizations include:
+
+- Nine individual handbag designs.
+- Custom AL monogram branding.
+- Photorealistic luxury boutique background.
+- Shoppers browsing handbags and accessories.
+- Small leather goods and merchandise displays.
+- Marble flooring and gold-accented fixtures.
+- Crystal chandelier and floral arrangements.
+- Deep espresso serif typography.
+- Champagne-colored text shadows.
+- Metallic gold floating display shelves.
+- Customized Start button and hover effects.
+- Coordinated scoreboard and countdown displays.
+- Customized gameplay messaging.
+
+I retained the original HTML identifiers and shared
+CSS classes to maintain compatibility with the
+existing JavaScript functionality and automated tests.
+
+## 06 — Design Decisions and Trade-Offs
+
+### Difficulty and Game Duration
+
+The application supports easy, normal, and hard
+difficulty logic.
+
+I selected easy as the default difficulty because
+manual testing demonstrated that the longer display
+duration provided a more enjoyable experience,
+particularly when using a trackpad.
+
+The easy difficulty displays handbags for 1,500
+milliseconds. I retained the original 10-second
+game duration to maintain the intended gameplay
+and compatibility with the provided tests.
+
+### Visual Design
+
+I experimented with several handbag display designs,
+including gold oval platforms, white platforms,
+luxury gift boxes, and branded shopping bags.
+
+I ultimately selected floating gold shelves because
+they provided the cleanest luxury boutique appearance.
+
+The initial background consisted of a champagne
+and gold CSS gradient. I later replaced it with
+a photorealistic boutique interior to create a
+more immersive shopping experience.
+
+The trade-off was an increase in image asset size
+and visual complexity.
+
+### Code Compatibility
+
+I retained the original function names, HTML
+identifiers, and shared CSS classes to minimize
+unnecessary changes to the starter architecture
+and preserve automated test compatibility.
+
+### Scope Management
+
+I prioritized the required functionality and
+visual originality rather than introducing
+unnecessary features.
+
+Audio effects and background music were considered
+but intentionally excluded to maintain a clean,
+distraction-free experience and control project scope.
+
+### Known Limitations
+
+- Difficulty is configured in JavaScript rather
+  than through a player-facing control.
+- Custom image assets increase the application size.
+- Smaller browser windows may require scrolling
+  or adjustments to browser zoom.
+- Clicking Start during an active round resets
+  the score without restarting the countdown.
+
+## 07 — Challenges and Debugging
+
+### DOM Selectors
+
+Initial errors occurred because required DOM
+selectors had not been initialized.
+
+I corrected the declarations using querySelector()
+and querySelectorAll() to establish the connection
+between the HTML elements and JavaScript.
+
+### Function Organization
+
+During development, some functions were incorrectly
+nested within other functions.
+
+I reorganized the functions into their intended
+scope and used automated test results to identify
+and resolve the errors.
+
+### Timer Behavior
+
+Manual testing identified an issue with the initial
+countdown display.
+
+I updated setDuration() to initialize both the
+remaining time and the visible timer display.
+
+### Click Detection and Gameplay Speed
+
+During manual gameplay testing, I experienced
+difficulty catching some handbags using a trackpad.
+
+I used temporary console logging to investigate
+click events and reviewed CSS positioning and
+pointer-event behavior.
+
+I selected a longer display duration to improve
+the gameplay experience and removed the temporary
+debugging statements.
+
+### Restart Behavior
+
+I added a conditional check to prevent multiple
+countdown intervals from starting during an
+active game.
+
+I also adjusted the placement of clearScore()
+to preserve compatibility with the automated tests.
+
+### Background Integration and Readability
+
+After implementing the realistic boutique background,
+I identified a text readability issue.
+
+I selected deep espresso lettering (#211509)
+and champagne-colored text shadows (#fff4dc)
+to improve contrast while maintaining the
+luxury aesthetic.
+
+I also removed redundant CSS from an earlier
+display design.
+
+### Deployment Configuration
+
+I configured Parcel to generate a production build
+using relative asset paths for GitHub Pages.
+
+I encountered Node.js compatibility issues during
+development and deployment and used Node Version
+Manager to select compatible Node.js versions.
+
+## 08 — Quality Assurance and Testing
+
+I used incremental automated testing and manual
+quality assurance throughout development.
+
+### Automated Test Progress
+
+| Development Milestone | Passed | Total |
+|---|---:|---:|
+| US-01 — Basic Structure | 15 | 32 |
+| US-02 — Randomization | 20 | 32 |
+| US-03 — Game Lifecycle | 23 | 32 |
+| US-04 — Scoring | 25 | 32 |
+| US-05 — Countdown Timer | 32 | 32 |
+| US-06 — Gameplay and Design Testing | 32 | 32 |
+
+### Achieved Automated Test Results
+
+- Total tests: 32
+- Tests passed: 32
+- Tests failed: 0
+- Pass rate: 100%
+
+### Manual Quality Assurance
+
+Manual testing included:
+
+- Starting the game.
+- Verifying random handbag appearances.
+- Confirming handbag visibility.
+- Clicking handbags to increase the score.
+- Observing the countdown timer.
+- Reviewing game completion behavior.
+- Testing repeated gameplay.
+- Evaluating display duration.
+- Reviewing visual appearance and text readability.
+- Accessing the deployed GitHub Pages application.
+
+Automated testing helped identify functional
+defects, while manual testing helped identify
+usability and visual design improvements.
+
+## 09 — AI Assistance and Justification
+
+I used ChatGPT as an AI-assisted learning and
+development resource throughout the project.
+
+AI assistance included:
+
+- Reviewing user stories and acceptance criteria.
+- Organizing the implementation plan.
+- Explaining JavaScript functions and concepts.
+- Providing code examples and debugging guidance.
+- Interpreting automated test failures.
+- Generating custom handbag image assets.
+- Generating a photorealistic boutique background.
+- Evaluating CSS positioning and text readability.
+- Troubleshooting deployment configuration.
+- Organizing project documentation.
+
+I used AI assistance to support development,
+reduce troubleshooting time, and reinforce my
+understanding of web development concepts.
+
+I participated in implementing and testing the
+code, evaluating design alternatives, identifying
+gameplay issues, and selecting the final design.
+
+AI-generated recommendations were evaluated through
+automated testing, manual testing, and review
+before being incorporated into the application.
+
+## 10 — Version Control
+
+I used Git and GitHub throughout development
+to maintain version control and document
+incremental progress.
+
+Commits were created after completing user stories,
+resolving defects, improving gameplay, customizing
+the visual design, and configuring deployment.
+
+This approach provided a historical record of
+development decisions and protected completed work.
+
+[View Git Commit History](https://github.com/TheSwankyMerchant/catch-a-bag/commits/main/)
+
+## 11 — Installation and Deployment
+
+### Local Installation
+
+    git clone https://github.com/TheSwankyMerchant/catch-a-bag.git
+    cd catch-a-bag
+    npm install
+
+### Start the Application
+
+    npm start
+
+### Run Automated Tests
+
+    npm test
+
+### Create Production Build
+
+    npm run build
+
+### Deploy to GitHub Pages
+
+    npx gh-pages -d dist
+
+The application uses Parcel for production builds
+and GitHub Pages for website hosting.
+
+[Launch Catch-A-Bag](https://theswankymerchant.github.io/catch-a-bag/)
+
+## 12 — Supporting Evidence
+
+Supporting project evidence includes:
+
+- Git commit history.
+- Automated test results.
+- Replit reference screenshots.
+- Final application screenshots.
+- GitHub Pages deployment evidence.
+
+[View Git Commit History](https://github.com/TheSwankyMerchant/catch-a-bag/commits/main/)
+
+<!-- Insert supporting screenshots here before submission. -->
+
+## 13 — Project Summary
+
+Catch-A-Bag demonstrates my ability to transform
+a provided starter application into a functional,
+customized web game using HTML, CSS, and JavaScript.
+I followed a structured implementation approach,
+completing seven user stories and validating
+functionality through incremental testing.
+
+Throughout development, I addressed challenges
+involving DOM manipulation, function organization,
+timer behavior, click detection, visual readability,
+and deployment configuration.
+
+The application features nine custom AL handbag
+designs, a photorealistic luxury boutique environment,
+metallic gold floating shelves, randomized gameplay,
+scoring, and a countdown timer.
+
+I used automated testing, manual quality assurance,
+version control, and AI-assisted technical guidance
+throughout development. I achieved a 100% automated
+test pass rate during development and successfully
+deployed the application through GitHub Pages.
+
+This project strengthened my understanding of web
+development, creative design, debugging, quality
+assurance, and application deployment.
 
 ---
+
+# Original Capstone Requirements
+
 
 # Original Capstone Requirements
 
