@@ -9,7 +9,7 @@ let time = 0;
 let timer;
 let lastHole = 0;
 let points = 0;
-let difficulty = "normal";
+let difficulty = "easy";
 
 /**
  * Generates a random integer within a range.
@@ -225,6 +225,7 @@ function whack(event) {
   // TODO: Write your code here.
   updateScore();
   return points;
+  console.log("Handbag clicked");
 }
 
 /**
