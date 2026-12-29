@@ -58,7 +58,7 @@ customize the visual design, and deploy the application.
 
 
 | User Story | Implementation |
-|---|---|
+
 | US-01 | Establish HTML structure and DOM selectors |
 | US-02 | Implement randomization and difficulty logic |
 | US-03 | Implement handbag visibility and game lifecycle |
@@ -66,7 +66,8 @@ customize the visual design, and deploy the application.
 | US-05 | Implement countdown timer |
 | US-06 | Customize the game with original visual designs |
 | US-07 | Deploy the application using GitHub Pages |
-=======
+
+
 | User Story | Implementation                                  |
 | ---------- | ----------------------------------------------- |
 | US-01      | Establish HTML structure and DOM selectors      |
