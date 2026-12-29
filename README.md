@@ -56,7 +56,7 @@ user stories. My approach was to establish the core
 functionality, validate each component incrementally,
 customize the visual design, and deploy the application.
 
-<<<<<<< HEAD
+
 | User Story | Implementation |
 |---|---|
 | US-01 | Establish HTML structure and DOM selectors |
@@ -76,7 +76,7 @@ customize the visual design, and deploy the application.
 | US-05      | Implement countdown timer                       |
 | US-06      | Customize the game with original visual designs |
 | US-07      | Deploy the application using GitHub Pages       |
->>>>>>> bd819ac (Finalize capstone README and supporting development evidence)
+
 
 ### Implementation Strategy
 
@@ -325,7 +325,6 @@ quality assurance throughout development.
 
 ### Automated Test Progress
 
-<<<<<<< HEAD
 | Development Milestone | Passed | Total |
 |---|---:|---:|
 | US-01 — Basic Structure | 15 | 32 |
@@ -343,7 +342,6 @@ quality assurance throughout development.
 | US-04 — Scoring                     |     25 |    32 |
 | US-05 — Countdown Timer             |     32 |    32 |
 | US-06 — Gameplay and Design Testing |     32 |    32 |
->>>>>>> bd819ac (Finalize capstone README and supporting development evidence)
 
 ### Achieved Automated Test Results
 
@@ -527,10 +525,7 @@ Git commit history, automated test results, and
 application screenshots are provided as alternative
 supporting evidence of the development process.
 
-<<<<<<< HEAD
 
-=======
->>>>>>> bd819ac (Finalize capstone README and supporting development evidence)
 ## 13 — Project Summary
 
 Catch-A-Bag demonstrates my ability to transform
@@ -560,17 +555,11 @@ This project strengthened my understanding of web
 development, creative design, debugging, quality
 assurance, and application deployment.
 
----
 
 # Original Capstone Requirements
 
-<<<<<<< HEAD
-
-# Original Capstone Requirements
-
-=======
->>>>>>> bd819ac (Finalize capstone README and supporting development evidence)
-Chegg's existing README content, unchanged.# Whack-a-Mole!
+Chegg's existing README content, unchanged.
+# Whack-a-Mole!
 
 A local game development studio has decided to create a new game that's based on Whack-A-Mole. If you've ever been to an arcade, you have probably seen or played Whack-A-Mole. It's a game in which a player uses a mallet to hit toy moles, which appear at random, back into their holes.
 
