@@ -424,17 +424,86 @@ and GitHub Pages for website hosting.
 
 ## 12 — Supporting Evidence
 
-Supporting project evidence includes:
+The following screenshots document incremental
+development, automated testing, debugging,
+creative design, and version control throughout
+the Catch-A-Bag project.
 
-- Git commit history.
-- Automated test results.
-- Replit reference screenshots.
-- Final application screenshots.
-- GitHub Pages deployment evidence.
+### 12.1 — Baseline Testing
 
-[View Git Commit History](https://github.com/TheSwankyMerchant/catch-a-bag/commits/main/)
+Initial automated testing established a baseline
+for measuring development progress.
 
-<!-- Insert supporting screenshots here before submission. -->
+![Baseline Testing](screenshots/01-baseline-test.png)
+
+### 12.2 — US-01: Basic Game Structure
+
+Initial implementation of the HTML game structure,
+including the game title, display grid, Start button,
+scoreboard, and timer.
+
+![Basic Game Structure](screenshots/02-US01-game-structure.png)
+
+### 12.3 — US-01: Automated Test Results
+
+Validation of the basic game structure and
+DOM selectors.
+
+![US-01 Test Results](screenshots/03-US01-test-results.png)
+
+### 12.4 — US-03: Game Lifecycle
+
+Incremental testing of randomized handbag
+visibility and game lifecycle functions.
+
+![US-03 Test Results](screenshots/03-US03-test-results.png)
+
+### 12.5 — US-04: Scoring
+
+Validation of scoring functionality and
+click event handling.
+
+![US-04 Test Results](screenshots/03-US04-test-results.png)
+
+### 12.6 — US-05: All Automated Tests Passed
+
+Successful completion of all 32 automated tests,
+achieving a 100% pass rate during development.
+
+![All Tests Passed](screenshots/03-US05-all-tests-passed.png)
+
+### 12.7 — Final Application
+
+The completed Catch-A-Bag Luxury Boutique Edition
+demonstrates originality through custom handbag
+designs, AL branding, realistic boutique imagery,
+metallic gold shelves, and coordinated typography.
+
+![Final Catch-A-Bag Application](screenshots/final-game.png)
+
+### 12.8 — Git Commit History
+
+Git commit history demonstrates incremental
+development, defect resolution, feature
+implementation, and version control.
+
+![Git Commit History](screenshots/git-commit-history.png)
+
+[View Complete Git Commit History](https://github.com/TheSwankyMerchant/catch-a-bag/commits/main/)
+
+### 12.9 — Replit Reference Availability
+
+The Replit reference examples provided in the
+original capstone instructions were inaccessible.
+
+Development, debugging, and testing were conducted
+using Visual Studio Code, local browser testing,
+Jest, and Puppeteer.
+
+Git commit history, automated test results, and
+application screenshots are provided as alternative
+supporting evidence of the development process.
+
 
 ## 13 — Project Summary
 
