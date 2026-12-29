@@ -1,14 +1,11 @@
-<<<<<<< HEAD
 
-=======
->>>>>>> bd819ac (Finalize capstone README and supporting development evidence)
 # 👜 Catch-A-Bag — Luxury Boutique Edition
 
 **Click START to Slay!**
 
 ## 01 — Project Overview
 
-- Developer: Alexzandara Love
+- Developer: Alexzandara Love - Harmo
 - Program: Chegg Skills — Web Development Certificate
 - Project: Final Capstone
 - Original Game: Whack-A-Mole
