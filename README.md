@@ -334,7 +334,7 @@ quality assurance throughout development.
 | US-04 — Scoring | 25 | 32 |
 | US-05 — Countdown Timer | 32 | 32 |
 | US-06 — Gameplay and Design Testing | 32 | 32 |
-=======
+
 | Development Milestone               | Passed | Total |
 | ----------------------------------- | -----: | ----: |
 | US-01 — Basic Structure             |     15 |    32 |
